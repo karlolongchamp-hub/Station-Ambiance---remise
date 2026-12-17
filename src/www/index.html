@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station-Ambiance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="nom-objet">Station-Ambiance</h1>
+    <span id="badge" class="badge hors-ligne">Connexion…</span>
+  </header>
+
+  <main class="grille">
+
+    <!-- Temperature -->
+    <section class="carte" id="carte-temperature">
+      <h2>Température</h2>
+      <p class="valeur">
+        <span id="temperature">--.-</span> <small>°C</small>
+      </p>
+    </section>
+
+    <!-- Humidite -->
+    <section class="carte">
+      <h2>Humidité</h2>
+      <p class="valeur">
+        <span id="humidite">--</span> <small>%</small>
+      </p>
+    </section>
+
+    <!-- Lumiere -->
+    <section class="carte">
+      <h2>Lumière</h2>
+      <p class="valeur">
+        <span id="lumiere">--</span> <small>%</small>
+      </p>
+    </section>
+
+    <!-- Mode de fonctionnement -->
+    <section class="carte">
+      <h2>Mode</h2>
+      <p class="valeur"><span id="mode">--</span></p>
+      <div class="boutons">
+        <button id="mode-auto">AUTO</button>
+        <button id="mode-manuel" class="secondaire">MANUEL</button>
+      </div>
+    </section>
+
+    <!-- DEL rouge -->
+    <section class="carte">
+      <h2>Alerte (DEL rouge)</h2>
+      <p class="etat-del">
+        <span id="voyant" class="voyant"></span>
+        <span id="etat-del">inconnue</span>
+      </p>
+      <div class="boutons">
+        <button id="bouton-on">ON</button>
+        <button id="bouton-off" class="secondaire">OFF</button>
+      </div>
+    </section>
+
+    <!-- Veilleuse -->
+    <section class="carte">
+      <h2>Veilleuse</h2>
+      <p class="etat-del">
+        <span id="voyant-veilleuse" class="voyant"></span>
+        <span id="etat-veilleuse">-- %</span>
+      </p>
+      <div class="boutons">
+        <button id="veilleuse-on">ON</button>
+        <button id="veilleuse-off" class="secondaire">OFF</button>
+      </div>
+    </section>
+
+    <!-- Seuil de temperature -->
+    <section class="carte">
+      <h2>Seuil d’alerte</h2>
+      <p class="valeur">
+        <span id="seuil-actuel">--.-</span> <small>°C</small>
+      </p>
+      <input id="seuil" type="number" step="0.5" min="10" max="40" placeholder="ex. 25.5">
+      <div class="boutons">
+        <button id="bouton-seuil">Appliquer</button>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    Dernière mise à jour : <span id="maj">jamais</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
